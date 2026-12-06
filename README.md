@@ -88,4 +88,4 @@
 <!-- ROTATING_GIF_END -->
 </p>
 
-<img src="assets/footer-skyline.webp" width="100%" alt=""/>
+<img src="assets/footer.svg" width="100%" alt=""/>

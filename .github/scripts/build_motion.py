@@ -7,6 +7,7 @@ import base64, random
 
 F = "font-family='ui-monospace,Menlo,Consolas,monospace'"
 CHAR = 0.6  # largura média de um caractere monoespaçado, em em
+VX = 560   # posição x do violino
 T = 14      # duração do ciclo (s)
 
 
@@ -47,12 +48,16 @@ def hero(theme, c1, c2, c3, y, rain_color, rain_x0):
         rain += (f"<line x1='{x}' y1='-50' x2='{x-ln*.35:.0f}' y2='{-50+ln}' stroke='{rain_color}' stroke-width='1.4' "
                  f"stroke-linecap='round' opacity='{random.uniform(.25,.6):.2f}' class='r' style='animation-duration:{d:.2f}s;animation-delay:-{random.uniform(0,2):.2f}s'/>")
     css += ".r{animation:fall linear infinite}@keyframes fall{to{transform:translate(-190px,540px)}}"
-    css += "@media (prefers-reduced-motion:reduce){.r,.cur{animation:none}}"
+    css += ("@media (prefers-reduced-motion:reduce){.r,.cur,.fl{animation:none}}"
+            ".fl{transform-box:fill-box;transform-origin:center;animation:float 6s ease-in-out infinite}"
+            "@keyframes float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-14px) rotate(3deg)}}"
+)
+    obj = (f"<image class='fl' href='data:image/webp;base64,{b64('assets/violin-3d.webp')}' x='{VX}' y='40' width='260' height='260'/>")
     return (f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1660 400' width='1660' height='400'>"
             f"<style>{css}</style>"
             f"<image href='data:image/webp;base64,{b64(f'assets/src/hero-{theme}.webp')}' width='1660' height='400'/>"
             f"<clipPath id='bounds'><rect width='1660' height='400'/></clipPath><g clip-path='url(#bounds)'>{rain}</g>"
-            f"{body}</svg>")
+            f"{obj}{body}</svg>")
 
 
 open("assets/hero-dark.svg", "w", encoding="utf-8").write(hero("dark", "#f3e8ff", "#d629d9", "#8921a6", [150, 215, 280, 330], "#e9b6ff", 450))
@@ -83,3 +88,17 @@ btn = (
     "<g class='a'><path d='M450 48 H478 M466 36 L480 48 L466 60' fill='none' stroke='#d629d9' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/></g></svg>"
 )
 open("assets/btn-projects.svg", "w", encoding="utf-8").write(btn)
+
+# rodapé: skyline + fones flutuando, ondas sonoras saindo das conchas
+rings = "".join(f"<circle class='w' cx='1250' cy='150' r='40' style='animation-delay:-{i*1.2:.1f}s'/>" for i in range(3))
+foot = (
+    "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1660 300' width='1660' height='300'>"
+    "<style>.fl{transform-box:fill-box;transform-origin:center;animation:float 7s ease-in-out infinite}"
+    "@keyframes float{0%,100%{transform:translateY(0) rotate(2deg)}50%{transform:translateY(-12px) rotate(-3deg)}}"
+    ".w{fill:none;stroke:#d629d9;stroke-width:3;transform-box:fill-box;transform-origin:center;animation:wv 3.6s ease-out infinite}"
+    "@keyframes wv{0%{transform:scale(1);opacity:.7}100%{transform:scale(3.6);opacity:0}}"
+    "@media (prefers-reduced-motion:reduce){.fl,.w{animation:none}.w{opacity:0}}</style>"
+    f"<image href='data:image/webp;base64,{b64('assets/footer-skyline.webp')}' width='1660' height='300'/>"
+    f"{rings}<image class='fl' href='data:image/webp;base64,{b64('assets/headphones-3d.webp')}' x='1140' y='40' width='220' height='220'/></svg>"
+)
+open("assets/footer.svg", "w", encoding="utf-8").write(foot)
