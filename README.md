@@ -49,7 +49,7 @@
 <p align='center'><a href='https://wallacedev.com.br'><img src='assets/btn-projects.svg' width='360' alt='ver mais projetos'/></a></p>
 <!-- PROJECTS_END -->
 
-<h2><img src="assets/h-stack.svg" width="100%" alt="Stack"/></h2>
+<img src="assets/h-stack.svg" width="100%" alt="Stack"/>
 
 <!-- STACK_START -->
 <p align='center'><img src='assets/stack.svg' width='100%' alt='stack do portfólio'/></p>
