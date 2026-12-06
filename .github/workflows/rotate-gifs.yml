@@ -5,6 +5,11 @@ on:
     - cron: "0 12 * * *"   # daily at noon UTC
   workflow_dispatch:
 
+# mesmo grupo do music-card: nunca dois pushes na main ao mesmo tempo
+concurrency:
+  group: profile-commit
+  cancel-in-progress: false
+
 jobs:
   rotate:
     runs-on: ubuntu-latest

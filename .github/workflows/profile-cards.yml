@@ -1,0 +1,29 @@
+name: Update Profile Cards
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"   # a cada 6h; projetos/skills mudam pouco
+  workflow_dispatch:
+
+concurrency:
+  group: profile-commit
+  cancel-in-progress: false
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build cards from portfolio API
+        run: python3 .github/scripts/profile_cards.py
+
+      # só commita se a API trouxe algo novo
+      - uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: update profile cards [skip ci]"
+          file_pattern: README.md assets/card-*.svg
+          commit_author: "github-actions[bot] <github-actions[bot]@users.noreply.github.com>"
