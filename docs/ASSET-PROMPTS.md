@@ -220,6 +220,34 @@ Cut-paper zine poster on cream paper: a rooftop skyline with a cat silhouette an
 
 ---
 
+## A11 · violino 3D (objeto flutuante)
+
+- **Onde:** hero (ao lado do título) — flutua e gira levemente no SVG; a sombra é desenhada por mim. Combina com o "estudando: violino" do README.
+- **Gerar:** `1024x1024` · **Final:** `~420x420`, fundo removido (vira PNG/WebP com transparência) · WebP ≤ 90 KB
+- **Refs:** `transferir.png` (cores e grafite), `2c24a149…` (brilho de neon)
+- **Importante:** o fundo precisa ser **uma cor chapada única** (`#0f0526`) para eu recortar o objeto limpo. Sem sombra no chão, sem glow espalhado pelo fundo.
+
+```
+A stylized 3D render of a violin floating in mid-air, shown at a three-quarter angle, centered, with generous empty margin on every side (the object fills about 60% of the frame). Glossy lacquered body in deep violet #2f0559 with orchid #8921a6 highlights, strings and fingerboard in black, bridge and pegs in neon magenta #d629d9, a few spray-paint drips and small graffiti scribbles on the body, chunky slightly toy-like proportions, soft studio lighting from the upper right in magenta with a faint cyan rim light on the left edge. Tiny floating particles near the object only. Pure flat solid #0f0526 background, no floor, no cast shadow, no glow spreading across the background, nothing else in the frame. No text, no logos.
+```
+
+## A12 · fones 3D (objeto flutuante)
+
+- **Onde:** hero ou rodapé, em par com o violino (mesma luz e escala de materiais).
+- **Gerar:** `1024x1024` · **Final:** `~420x420`, fundo removido · WebP ≤ 90 KB
+- **Refs:** `transferir.png`, `2c24a149…`
+- **Dica:** gere na mesma conversa do A11 e diga "same lighting and style as the previous image" para os dois parecerem do mesmo set.
+
+```
+A stylized 3D render of over-ear studio headphones floating in mid-air, shown at a three-quarter angle, centered, with generous empty margin on every side (the object fills about 60% of the frame). Matte-glossy black headband and ear cups with deep violet #2f0559 cushions, thin neon magenta #d629d9 light strips along the headband and a glowing ring on each ear cup, a few spray-paint drips and small graffiti scribbles, chunky slightly toy-like proportions, soft studio lighting from the upper right in magenta with a faint cyan rim light on the left edge. Tiny floating particles near the object only. Pure flat solid #0f0526 background, no floor, no cast shadow, no glow spreading across the background, nothing else in the frame. No text, no logos.
+```
+
+## Opcional · mais objetos do mesmo set
+
+Se os dois ficarem bons, repita o prompt trocando só o objeto: `a cassette tape`, `a boombox`, `a metronome` ou `a spray paint can`. Mantenha o resto do texto igual para a luz e o material não mudarem.
+
+---
+
 # Resumo de entrega
 
 | ID | Arquivo final | Gerar | Final | Tema |
@@ -233,6 +261,8 @@ Cut-paper zine poster on cream paper: a rooftop skyline with a cat silhouette an
 | A07 | `footer-skyline.webp` | 1536×1024 | 1660×300 | escuro |
 | A08 | `grain.png` | 1024×1024 | 512×512 | ambos |
 | A09 | `neon-ornament.webp` | 1024×1536 | 300×900 | escuro |
+| A11 | `violin-3d.webp` (com transparência) | 1024×1024 | ~420×420 | escuro |
+| A12 | `headphones-3d.webp` (com transparência) | 1024×1024 | ~420×420 | escuro |
 | L1–L3 | `loop-dark-*.gif` | 1536×1024 | 830×467 | escuro |
 | L4–L5 | `loop-light-*.gif` | 1536×1024 | 830×467 | claro |
 
