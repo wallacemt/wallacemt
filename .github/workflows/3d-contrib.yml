@@ -1,0 +1,31 @@
+name: 3D Contributions
+
+on:
+  schedule:
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+  push:
+    branches: [redesign/dynamic-readme]   # remover após o merge na main
+
+concurrency:
+  group: profile-commit
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/3d-settings.json
+      - uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: update 3d contributions [skip ci]"
+          file_pattern: profile-3d-contrib/*.svg
+          commit_author: "github-actions[bot] <github-actions[bot]@users.noreply.github.com>"

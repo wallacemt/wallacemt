@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: "0 */6 * * *"   # a cada 6h; projetos/skills mudam pouco
   workflow_dispatch:
+  push:
+    branches: [redesign/dynamic-readme]   # remover após o merge na main
 
 concurrency:
   group: profile-commit

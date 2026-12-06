@@ -68,3 +68,18 @@ neon = (
 )
 open("assets/neon.svg", "w", encoding="utf-8").write(neon)
 print("ok")
+
+# botão "ver mais projetos": borda neon que pulsa e seta que desliza
+btn = (
+    "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 96' width='520' height='96'>"
+    "<style>.o{animation:p 2.4s ease-in-out infinite}@keyframes p{0%,100%{stroke-opacity:.45}50%{stroke-opacity:1}}"
+    ".a{animation:s 1.4s ease-in-out infinite}@keyframes s{0%,100%{transform:translateX(0)}50%{transform:translateX(10px)}}"
+    "@media (prefers-reduced-motion:reduce){.o,.a{animation:none}}</style>"
+    "<defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#2f0559'/><stop offset='1' stop-color='#8921a6'/></linearGradient></defs>"
+    "<rect x='6' y='6' width='508' height='84' rx='12' fill='#0f0526'/>"
+    "<rect x='6' y='6' width='508' height='84' rx='12' fill='url(#g)' opacity='.55'/>"
+    "<rect class='o' x='6' y='6' width='508' height='84' rx='12' fill='none' stroke='#d629d9' stroke-width='3'/>"
+    f"<text x='56' y='60' {F} font-size='30' font-weight='700' letter-spacing='3' fill='#f3e8ff'>VER MAIS PROJETOS</text>"
+    "<g class='a'><path d='M450 48 H478 M466 36 L480 48 L466 60' fill='none' stroke='#d629d9' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/></g></svg>"
+)
+open("assets/btn-projects.svg", "w", encoding="utf-8").write(btn)
