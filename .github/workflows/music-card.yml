@@ -1,0 +1,30 @@
+name: Update Music Card
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # a cada 30 min (o GitHub pode atrasar em horários de pico)
+  workflow_dispatch:
+
+# mesmo grupo do rotate-gifs: nunca dois pushes na main ao mesmo tempo
+concurrency:
+  group: profile-commit
+  cancel-in-progress: false
+
+jobs:
+  music:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build music card
+        run: python3 .github/scripts/music_card.py assets/music-card.svg wallacedev
+
+      # só commita se o SVG mudou (nova faixa) — sem commit vazio a cada rodada
+      - uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: update music card [skip ci]"
+          file_pattern: assets/music-card.svg
+          commit_author: "github-actions[bot] <github-actions[bot]@users.noreply.github.com>"

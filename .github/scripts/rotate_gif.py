@@ -1,13 +1,13 @@
 import re
 
-DARK_GIFS = ["rain_astetic_dark.gif", "stairs_dark.gif", "underground_dark.gif"]
-LIGHT_GIFS = ["building_white.gif", "stairs_white.gif"]
+DARK_GIFS = ["loop-dark-rain-alley.gif", "loop-dark-graffiti-street.gif", "loop-dark-elevated-train.gif"]
+LIGHT_GIFS = ["loop-light-zine-city.gif", "loop-light-zine-rooftop.gif"]
 
 with open("README.md", "r", encoding="utf-8") as f:
     content = f.read()
 
 match = re.search(
-    r"<!-- ROTATING_GIF_START -->.*?assets/([^\s\"]+\.gif)", content, re.DOTALL
+    r"<!-- ROTATING_GIF_START -->.*?<img src=\"assets/([^\s\"]+\.gif)", content, re.DOTALL
 )
 current_dark = match.group(1) if match else DARK_GIFS[0]
 
@@ -20,9 +20,8 @@ new_light = LIGHT_GIFS[next_light_idx]
 
 new_section = f"""<!-- ROTATING_GIF_START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/{new_dark}" style="border-radius:50%;">
-  <source media="(prefers-color-scheme: light)" srcset="assets/{new_light}" style="border-radius:50%;">
-  <img src="assets/{new_dark}" alt="vibe" width="50%" style="border-radius:70%;"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/{new_light}">
+  <img src="assets/{new_dark}" alt="vibe" width="70%"/>
 </picture>
 <!-- ROTATING_GIF_END -->"""
 

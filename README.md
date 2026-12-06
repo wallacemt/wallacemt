@@ -1,150 +1,91 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0526,50:2f0559,100:8921a6&height=120&section=header"/>
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=d629d9&size=32&center=true&vCenter=true&width=1000&lines=Hi,+I'm+Wallace+Santana;Full+Stack+Developer+%26+Cloud+Engineer;AWS+Certified+Cloud;Salvador,+BA+%F0%9F%87%A7%F0%9F%87%B7)](https://git.io/typing-svg)
-
-<div align="center" style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
-
-  <img alt="streak-stats" height="165em" src="https://github-readme-streak-stats-eight.vercel.app/?user=wallacemt&theme=tokyonight&hide_border=true&border_radius=4.5&locale=pt_BR&short_numbers=true&date_format=j+M%5B+Y%5D&mode=daily&sections=total%2Ccurrent%2Clongest&card_width=495&card_height=195&type=svg&hide_current_streak=true"/>
-</div>
-
-<br>
-
-<div align="center">
-  <a href="https://www.instagram.com/wallace_stm" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-2f0559?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>&nbsp;
-  <a href="https://discord.gg/FkYHQEgr" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-2f0559?style=for-the-badge&logo=discord&logoColor=white"/>
-  </a>&nbsp;
-  <a href="mailto:wallacesantanak0@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-2f0559?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>&nbsp;
-  <a href="https://www.linkedin.com/in/wallace-santanak0/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-2f0559?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</div>
-
----
-
-### ☁️ Cloud & DevOps
-
-![AWS](https://img.shields.io/badge/aws-2f0559?style=for-the-badge&logo=amazon&logoColor=FF9900)&nbsp;
-![Docker](https://img.shields.io/badge/Docker-2f0559?style=for-the-badge&logo=docker&logoColor=white)&nbsp;
-![Kubernetes](https://img.shields.io/badge/Kubernetes-2f0559?style=for-the-badge&logo=kubernetes&logoColor=white)&nbsp;
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2f0559?style=for-the-badge&logo=githubactions&logoColor=white)&nbsp;
-![Kafka](https://img.shields.io/badge/Kafka-2f0559?style=for-the-badge&logo=apachekafka&logoColor=white)&nbsp;
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-2f0559?style=for-the-badge&logo=rabbitmq&logoColor=white)
-
-### 🔧 Backend
-
-![Java](https://img.shields.io/badge/Java-2f0559?style=for-the-badge&logo=openjdk&logoColor=white)&nbsp;
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-2f0559?style=for-the-badge&logo=springboot&logoColor=white)&nbsp;
-![Node.js](https://img.shields.io/badge/Node.js-2f0559?style=for-the-badge&logo=nodedotjs&logoColor=white)&nbsp;
-![TypeScript](https://img.shields.io/badge/TypeScript-2f0559?style=for-the-badge&logo=typescript&logoColor=white)&nbsp;
-![PHP](https://img.shields.io/badge/PHP-2f0559?style=for-the-badge&logo=php&logoColor=white)
-
-### 🎨 Frontend
-
-![React](https://img.shields.io/badge/React-2f0559?style=for-the-badge&logo=react&logoColor=61DAFB)&nbsp;
-![Next.js](https://img.shields.io/badge/Next.js-2f0559?style=for-the-badge&logo=nextdotjs&logoColor=white)&nbsp;
-![Angular](https://img.shields.io/badge/Angular-2f0559?style=for-the-badge&logo=angular&logoColor=white)&nbsp;
-![TailwindCSS](https://img.shields.io/badge/Tailwind-2f0559?style=for-the-badge&logo=tailwindcss&logoColor=white)&nbsp;
-![Vite](https://img.shields.io/badge/Vite-2f0559?style=for-the-badge&logo=vite&logoColor=white)
-
-### 🗄️ Database
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2f0559?style=for-the-badge&logo=postgresql&logoColor=white)&nbsp;
-![MongoDB](https://img.shields.io/badge/MongoDB-2f0559?style=for-the-badge&logo=mongodb&logoColor=white)&nbsp;
-![Redis](https://img.shields.io/badge/Redis-2f0559?style=for-the-badge&logo=redis&logoColor=white)&nbsp;
-![MySQL](https://img.shields.io/badge/MySQL-2f0559?style=for-the-badge&logo=mysql&logoColor=white)
-
----
-
-### 🚀 Featured Projects
-
-[<img align="left" width="110px" alt="AWS Lab Quest" src="https://raw.githubusercontent.com/wallacemt/aws-lab-quest/main/awlq-app/public/logo.png"/>](https://github.com/wallacemt/aws-lab-quest)
-
-**&nbsp;&nbsp;&nbsp;AWS Lab Quest** \
-&nbsp;&nbsp;&nbsp;Web Platform • 2025–2026 \
-&nbsp;&nbsp;&nbsp;<img src="https://img.shields.io/badge/Next.js-2f0559?style=flat-square&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-2f0559?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prisma-2f0559?style=flat-square&logo=prisma&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-2f0559?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-2f0559?style=flat-square&logo=redis&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gemini_AI-2f0559?style=flat-square&logo=google&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-2f0559?style=flat-square&logo=supabase&logoColor=white"/>
-
-> Plataforma gamificada de preparação para certificações AWS — XP, níveis, conquistas e leaderboard em tempo real. Questões e labs gerados por IA, processados em background com BullMQ.
-
-<br><br>
-
----
-
-[<img align="left" width="110px" alt="Critix" src="https://raw.githubusercontent.com/wallacemt/critix-vault-desktop/main/public/images/logo-full.png"/>](https://github.com/wallacemt/critix-frontend)
-
-**&nbsp;&nbsp;&nbsp;Critix** \
-&nbsp;&nbsp;&nbsp;Fullstack Platform + Desktop App • 2024–2026 \
-&nbsp;&nbsp;&nbsp;<img src="https://img.shields.io/badge/React-2f0559?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Java-2f0559?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Boot-2f0559?style=flat-square&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tauri-2f0559?style=flat-square&logo=tauri&logoColor=white"/>
-<img src="https://img.shields.io/badge/Rust-2f0559?style=flat-square&logo=rust&logoColor=white"/>
-<img src="https://img.shields.io/badge/TailwindCSS-2f0559?style=flat-square&logo=tailwindcss&logoColor=white"/>
-<img src="https://img.shields.io/badge/JWT-2f0559?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
-
-> Plataforma de avaliação de filmes e séries com feed social, watchlist e ranking. Inclui o Critix Vault — app desktop que transforma pastas locais em uma biblioteca visual estilo streaming, usando Tauri + Rust.
-
-<br><br>
-
----
-
-[<img align="left" width="110px" alt="DevBank" src="https://res.cloudinary.com/dg9hqvlas/image/upload/v1743809959/DEVBANK_LOGO_xxcjyk.png"/>](https://github.com/wallacemt/devbank-backend)
-
-**&nbsp;&nbsp;&nbsp;DevBank** \
-&nbsp;&nbsp;&nbsp;Digital Banking App • 2025 \
-&nbsp;&nbsp;&nbsp;<img src="https://img.shields.io/badge/Java-2f0559?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Boot-2f0559?style=flat-square&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-2f0559?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2f0559?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/JWT-2f0559?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
-<img src="https://img.shields.io/badge/Swagger-2f0559?style=flat-square&logo=swagger&logoColor=white"/>
-
-> Banco digital fictício com autenticação 2FA + anti-brute-force, transferências Pix com histórico e comprovantes, e o TransferShell — um terminal interativo inspirado em Linux para realizar transações via comandos.
-
-## <br><br>
-
-### 🎖️ Certifications & Badges
-
-<p align="left">
-  <a href="https://www.credly.com/badges/5be872a8-9fd5-480d-b67d-3074198b5491/public_url" title="AWS Certified Cloud Practitioner">
-    <img src="https://res.cloudinary.com/dg9hqvlas/image/upload/v1780409495/aws-certified-cloud-practitioner_uezm74.png" width="15%" hspace="0.6%"/>
-  </a>
-  <a href="https://www.credly.com/badges/f55c4973-88ee-4bb2-96e2-4c972b99e7a8/public_url" title="AWS Academy Graduate - Cloud Foundations">
-    <img src="https://res.cloudinary.com/dg9hqvlas/image/upload/v1768687379/portifolio/badges/sjmphg9taw17x2fvflhn.png" width="15%" hspace="0.6%"/>
-  </a>
-  <a href="https://www.credly.com/badges/27df0dbc-f6e0-4ba7-864b-2cc9bf5335a8/public_url" title="AWS Academy Graduate - Cloud Developing">
-    <img src="https://res.cloudinary.com/dg9hqvlas/image/upload/v1768794169/portifolio/badges/giz2z5yps0ogsoxhwajl.png" width="15%" hspace="0.6%"/>
-  </a>
-  <a href="https://www.credly.com/badges/6333c739-bd01-4569-9fad-ed33db1f3494/public_url" title="AWS Academy Graduate - Cloud Architecting">
-    <img src="https://res.cloudinary.com/dg9hqvlas/image/upload/v1768794250/portifolio/badges/jgdohki9swwzmx3utsfs.png" width="15%" hspace="0.6%"/>
-  </a>
-  <a href="https://www.credly.com/badges/22a19c7e-55d1-417c-a3b2-6d82d15f374b/public_url" title="Cyber Threat Management">
-    <img src="https://res.cloudinary.com/dg9hqvlas/image/upload/v1768794373/portifolio/badges/p123wkrbltma6kgxezbi.png" width="15%" hspace="0.6%"/>
+<p align="center">
+  <a href="https://wallacedev.com.br">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+      <img src="assets/hero-dark.svg" alt="Wallace Santana — Full Stack Developer & Cloud Engineer" width="100%"/>
+    </picture>
   </a>
 </p>
 
----
+<p align="center">
+  <a href="https://wallacedev.com.br"><img src="https://img.shields.io/badge/PORTFOLIO-wallacedev.com.br-d629d9?style=for-the-badge&labelColor=0f0526"/></a>
+  <a href="https://www.linkedin.com/in/wallace-santanak0/"><img src="https://img.shields.io/badge/LinkedIn-8921a6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f0526"/></a>
+  <a href="mailto:wallacesantanak0@gmail.com"><img src="https://img.shields.io/badge/Gmail-8921a6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f0526"/></a>
+  <a href="https://www.instagram.com/wallace_stm"><img src="https://img.shields.io/badge/Instagram-8921a6?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0f0526"/></a>
+  <a href="https://discord.gg/FkYHQEgr"><img src="https://img.shields.io/badge/Discord-8921a6?style=for-the-badge&logo=discord&logoColor=white&labelColor=0f0526"/></a>
+</p>
 
-<p align="center"  >
+<img src="assets/divider-3.webp" width="100%" alt=""/>
+
+<table>
+  <tr>
+    <td width="200" align="center"><img src="assets/mascot.webp" width="180" alt="mascote"/></td>
+    <td>
+      <b>Salvador, BA 🇧🇷</b><br/>
+      Construo produtos full stack e infraestrutura na AWS.<br/>
+      Agora: <b>Critix Vault Desktop</b> (Tauri + Rust) · estudando: violino 🎻 e teoria musical
+    </td>
+    <td width="70" align="center"><img src="assets/neon.svg" height="170" alt=""/></td>
+  </tr>
+</table>
+
+<p align="center"><img src="assets/music-card.svg" alt="ouvindo agora" width="100%"/></p>
+
+<img src="assets/divider-1.webp" width="100%" alt=""/>
+
+<h2><img src="assets/h-projects.svg" width="100%" alt="Projects"/></h2>
+
+<!-- PROJECTS_START -->
+<table>
+  <tr>
+    <td width='50%'><a href='https://apps.microsoft.com/detail/9NN8QWP08TXP?hl=neutral&amp;gl=BR&amp;ocid=pdpshare'><img src='assets/card-1.svg' width='100%' alt='Critix Vault Desktop'/></a></td>
+    <td width='50%'><a href='https://aniweek.wallacedev.com.br/'><img src='assets/card-2.svg' width='100%' alt='Aniweek'/></a></td>
+  </tr>
+  <tr>
+    <td width='50%'><a href='https://awslq.wallacedev.com.br/'><img src='assets/card-3.svg' width='100%' alt='AWS Quest'/></a></td>
+    <td width='50%'><a href='https://github.com/wallacemt/doalink-front'><img src='assets/card-4.svg' width='100%' alt='DoaLink'/></a></td>
+  </tr>
+</table>
+<p align='center'><a href='https://wallacedev.com.br'><img src='assets/btn-projects.svg' width='360' alt='ver mais projetos'/></a></p>
+<!-- PROJECTS_END -->
+
+<h2><img src="assets/h-stack.svg" width="100%" alt="Stack"/></h2>
+
+<!-- STACK_START -->
+<p align='center'><img src='assets/stack.svg' width='100%' alt='stack do portfólio'/></p>
+<!-- STACK_END -->
+
+<img src="assets/divider-4.webp" width="100%" alt=""/>
+
+<h2><img src="assets/h-certs.svg" width="100%" alt="Certs &amp; Badges"/></h2>
+
+<!-- CERTS_START -->
+<p align='center'>
+  <a href='https://www.credly.com/badges/0bc36780-1818-480c-baec-5dbd8c020dbd/public_url'><img src='https://res.cloudinary.com/dg9hqvlas/image/upload/v1795104784/portifolio/certifications/badges/fsninvmiczx6anhchuvk.png' width='15%' hspace='0.6%' alt='AWS Certified Developer – Associate' title='AWS Certified Developer – Associate'/></a>
+  <a href='https://www.credly.com/badges/5be872a8-9fd5-480d-b67d-3074198b5491/public_url'><img src='https://res.cloudinary.com/dg9hqvlas/image/upload/v1780409495/aws-certified-cloud-practitioner_uezm74.png' width='15%' hspace='0.6%' alt='AWS Cloud Practitioner' title='AWS Cloud Practitioner'/></a>
+  <a href='https://www.credly.com/badges/8015b08b-9663-4c99-a303-d7f961f8b7d8/public_url'><img src='https://res.cloudinary.com/dg9hqvlas/image/upload/v1780587094/aws-re-start-graduate_k4ds5h.png' width='15%' hspace='0.6%' alt='AWS re/Start Graduate' title='AWS re/Start Graduate'/></a>
+  <a href='https://www.credly.com/badges/6333c739-bd01-4569-9fad-ed33db1f3494/public_url'><img src='https://res.cloudinary.com/dg9hqvlas/image/upload/v1768794250/portifolio/badges/jgdohki9swwzmx3utsfs.png' width='15%' hspace='0.6%' alt='AWS Academy Graduate - Cloud Architecting' title='AWS Academy Graduate - Cloud Architecting'/></a>
+  <a href='https://www.credly.com/badges/27df0dbc-f6e0-4ba7-864b-2cc9bf5335a8/public_url'><img src='https://res.cloudinary.com/dg9hqvlas/image/upload/v1768794169/portifolio/badges/giz2z5yps0ogsoxhwajl.png' width='15%' hspace='0.6%' alt='AWS Academy Graduate - Cloud Developing ' title='AWS Academy Graduate - Cloud Developing '/></a>
+  <a href='https://www.credly.com/badges/f55c4973-88ee-4bb2-96e2-4c972b99e7a8/public_url'><img src='https://res.cloudinary.com/dg9hqvlas/image/upload/v1768687379/portifolio/badges/sjmphg9taw17x2fvflhn.png' width='15%' hspace='0.6%' alt='AWS Academy Graduate - Cloud Foundations - Training Badge' title='AWS Academy Graduate - Cloud Foundations - Training Badge'/></a>
+  <a href='https://www.credly.com/badges/22a19c7e-55d1-417c-a3b2-6d82d15f374b/public_url'><img src='https://res.cloudinary.com/dg9hqvlas/image/upload/v1768794373/portifolio/badges/p123wkrbltma6kgxezbi.png' width='15%' hspace='0.6%' alt='Cyber Threat Management' title='Cyber Threat Management'/></a>
+</p>
+<!-- CERTS_END -->
+
+<p align="center">
 <!-- ROTATING_GIF_START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/underground_dark.gif" style="border-radius:50%;">
-  <source media="(prefers-color-scheme: light)" srcset="assets/building_white.gif" style="border-radius:50%;">
-  <img src="assets/underground_dark.gif" alt="vibe" width="50%" style="border-radius:70%;"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/loop-light-zine-city.gif">
+  <img src="assets/loop-dark-elevated-train.gif" alt="vibe" width="70%"/>
 </picture>
 <!-- ROTATING_GIF_END -->
 </p>
 
----
+<h2><img src="assets/h-activity.svg" width="100%" alt="Activity"/></h2>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8921a6,50:2f0559,100:0f0526&height=120&section=footer"/>
+<p align="center"><img src="assets/activity.svg" width="70%" alt="contribuições e maior sequência"/></p>
+
+<p align="center"><img src="profile-3d-contrib/profile-purple.svg" width="100%" alt="contribuições em 3D"/></p>
+
+<img src="assets/divider-2.webp" width="100%" alt=""/>
+
+<img src="assets/footer.svg" width="100%" alt=""/>
