@@ -90,7 +90,7 @@ btn = (
 open("assets/btn-projects.svg", "w", encoding="utf-8").write(btn)
 
 # rodapé: skyline + fones flutuando, ondas sonoras saindo das conchas
-rings = "".join(f"<circle class='w' cx='1250' cy='150' r='40' style='animation-delay:-{i*1.2:.1f}s'/>" for i in range(3))
+rings = "".join(f"<circle class='w' cx='1270' cy='165' r='50' style='animation-delay:-{i*1.2:.1f}s'/>" for i in range(3))
 foot = (
     "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1660 300' width='1660' height='300'>"
     "<style>.fl{transform-box:fill-box;transform-origin:center;animation:float 7s ease-in-out infinite}"
@@ -99,6 +99,6 @@ foot = (
     "@keyframes wv{0%{transform:scale(1);opacity:.7}100%{transform:scale(3.6);opacity:0}}"
     "@media (prefers-reduced-motion:reduce){.fl,.w{animation:none}.w{opacity:0}}</style>"
     f"<image href='data:image/webp;base64,{b64('assets/footer-skyline.webp')}' width='1660' height='300'/>"
-    f"{rings}<image class='fl' href='data:image/webp;base64,{b64('assets/headphones-3d.webp')}' x='1140' y='40' width='220' height='220'/></svg>"
+    f"{rings}<image class='fl' href='data:image/webp;base64,{b64('assets/headphones-3d.webp')}' x='1115' y='-8' width='310' height='310'/></svg>"
 )
 open("assets/footer.svg", "w", encoding="utf-8").write(foot)

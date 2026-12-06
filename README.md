@@ -71,14 +71,6 @@
 </p>
 <!-- CERTS_END -->
 
-<h2><img src="assets/sticker-activity.webp" width="56" align="absmiddle" alt=""/> Activity</h2>
-
-<p align="center"><img height="165" src="https://github-readme-streak-stats-eight.vercel.app/?user=wallacemt&theme=dark&background=0f0526&ring=d629d9&fire=d629d9&currStreakLabel=d629d9&currStreakNum=f3e8ff&sideNums=f3e8ff&sideLabels=8921a6&dates=8921a6&hide_border=true&border_radius=4.5&locale=pt_BR&short_numbers=true&mode=daily&sections=total%2Clongest&card_width=360&card_height=195" alt="contribuições e maior sequência"/></p>
-
-<p align="center"><img src="profile-3d-contrib/profile-purple.svg" width="100%" alt="contribuições em 3D"/></p>
-
-<img src="assets/divider-2.webp" width="100%" alt=""/>
-
 <p align="center">
 <!-- ROTATING_GIF_START -->
 <picture>
@@ -87,5 +79,13 @@
 </picture>
 <!-- ROTATING_GIF_END -->
 </p>
+
+<h2><img src="assets/sticker-activity.webp" width="56" align="absmiddle" alt=""/> Activity</h2>
+
+<p align="center"><img height="165" src="https://github-readme-streak-stats-eight.vercel.app/?user=wallacemt&theme=dark&background=0f0526&ring=d629d9&fire=d629d9&currStreakLabel=d629d9&currStreakNum=f3e8ff&sideNums=f3e8ff&sideLabels=8921a6&dates=8921a6&hide_border=true&border_radius=4.5&locale=pt_BR&short_numbers=true&mode=daily&sections=total%2Clongest&card_width=360&card_height=195" alt="contribuições e maior sequência"/></p>
+
+<p align="center"><img src="profile-3d-contrib/profile-purple.svg" width="100%" alt="contribuições em 3D"/></p>
+
+<img src="assets/divider-2.webp" width="100%" alt=""/>
 
 <img src="assets/footer.svg" width="100%" alt=""/>
