@@ -29,7 +29,7 @@
   </tr>
 </table>
 
-<p align="center"><img src="assets/music-card.svg?v=fc900a10" alt="ouvindo agora" width="100%"/></p>
+<p align="center"><img src="assets/music-card.svg?v=ef51c4c2" alt="ouvindo agora" width="100%"/></p>
 
 <img src="assets/divider-1.webp" width="100%" alt=""/>
 
