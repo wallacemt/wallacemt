@@ -143,6 +143,14 @@ def main():
     os.makedirs(os.path.dirname(OUT) or ".", exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         f.write(svg)
+    # cache-bust do Camo: a URL muda junto com o conteúdo do card
+    import hashlib, re
+    v = hashlib.md5(svg.encode()).hexdigest()[:8]
+    if os.path.exists("README.md"):
+        md = open("README.md", encoding="utf-8").read()
+        new = re.sub(r"assets/music-card\.svg(\?v=\w+)?", f"assets/music-card.svg?v={v}", md)
+        if new != md:
+            open("README.md", "w", encoding="utf-8").write(new)
     print(label, "|", work(cur), "| capa", bool(cover), "|", len(svg) // 1024, "KB")
 
 
