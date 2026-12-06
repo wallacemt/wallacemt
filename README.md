@@ -33,7 +33,7 @@
 
 <img src="assets/divider-1.webp" width="100%" alt=""/>
 
-<h2><img src="assets/h-projects.svg" width="100%" alt="Projects"/></h2>
+<img src="assets/h-projects.svg" width="100%" alt="Projects"/>
 
 <!-- PROJECTS_START -->
 <table>
@@ -57,7 +57,7 @@
 
 <img src="assets/divider-4.webp" width="100%" alt=""/>
 
-<h2><img src="assets/h-certs.svg" width="100%" alt="Certs &amp; Badges"/></h2>
+<img src="assets/h-certs.svg" width="100%" alt="Certs &amp; Badges"/>
 
 <!-- CERTS_START -->
 <p align='center'>
@@ -71,18 +71,14 @@
 </p>
 <!-- CERTS_END -->
 
-<p align="center">
-<!-- ROTATING_GIF_START -->
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/loop-light-zine-city.gif">
-  <img src="assets/loop-dark-elevated-train.gif" alt="vibe" width="70%"/>
-</picture>
-<!-- ROTATING_GIF_END -->
-</p>
 
-<h2><img src="assets/h-activity.svg" width="100%" alt="Activity"/></h2>
 
-<p align="center"><img src="assets/activity.svg" width="70%" alt="contribuições e maior sequência"/></p>
+<img src="assets/h-activity.svg" width="100%" alt="Activity"/>
+
+<div align="center" style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+
+  <img alt="streak-stats" height="165em" src="https://github-readme-streak-stats-eight.vercel.app/?user=wallacemt&theme=tokyonight&hide_border=true&border_radius=4.5&locale=pt_BR&short_numbers=true&date_format=j+M%5B+Y%5D&mode=daily&sections=total%2Ccurrent%2Clongest&card_width=495&card_height=195&type=svg&hide_current_streak=true"/>
+</div>
 
 <p align="center"><img src="profile-3d-contrib/profile-purple.svg" width="100%" alt="contribuições em 3D"/></p>
 
