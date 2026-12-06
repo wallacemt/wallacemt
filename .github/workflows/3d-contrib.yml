@@ -4,8 +4,6 @@ on:
   schedule:
     - cron: "0 18 * * *"
   workflow_dispatch:
-  push:
-    branches: [redesign/dynamic-readme]   # remover após o merge na main
 
 concurrency:
   group: profile-commit
@@ -24,8 +22,12 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: .github/3d-settings.json
+      - name: Activity card
+        run: python3 .github/scripts/activity_card.py ${{ github.repository_owner }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: update 3d contributions [skip ci]"
-          file_pattern: profile-3d-contrib/*.svg
+          file_pattern: profile-3d-contrib/*.svg assets/activity.svg
           commit_author: "github-actions[bot] <github-actions[bot]@users.noreply.github.com>"

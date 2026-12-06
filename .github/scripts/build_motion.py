@@ -102,3 +102,14 @@ foot = (
     f"{rings}<image class='fl' href='data:image/webp;base64,{b64('assets/headphones-3d.webp')}' x='1115' y='-8' width='310' height='310'/></svg>"
 )
 open("assets/footer.svg", "w", encoding="utf-8").write(foot)
+
+# títulos de seção: ícone + título + subtítulo na mesma linha, alinhados (h2 + img no GitHub desalinha)
+for name, title, sub in [("projects", "Projects", "ao vivo do portfólio"), ("stack", "Stack", "do portfólio"),
+                         ("certs", "Certs & Badges", ""), ("activity", "Activity", "")]:
+    tw = len(title) * 0.6 * 54
+    s = (f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1660 130' width='1660' height='130'>"
+         f"<image href='data:image/webp;base64,{b64(f'assets/sticker-{name}.webp')}' x='0' y='10' width='100' height='100'/>"
+         f"<text x='124' y='78' {F} font-size='54' font-weight='700' fill='#d629d9'>{title.replace('&', '&amp;')}</text>"
+         + (f"<text x='{124 + tw + 24:.0f}' y='78' {F} font-size='28' fill='#8921a6'>· {sub}</text>" if sub else "")
+         + "<line x1='0' y1='122' x2='1660' y2='122' stroke='#8921a6' stroke-opacity='.45' stroke-width='3'/></svg>")
+    open(f"assets/h-{name}.svg", "w", encoding="utf-8").write(s)
