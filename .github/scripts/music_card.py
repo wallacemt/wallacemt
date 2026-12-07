@@ -57,8 +57,8 @@ def vinyl(cover, playing):
         f"<image href='{cover}' x='-58' y='-58' width='116' height='116' clip-path='url(#lbl)'/>" if cover else ""
     )
     # arm: apoiado no disco quando está tocando, recolhido na lateral quando não
-    # disco só gira quando está tocando
-    spin = "<animateTransform attributeName='transform' type='rotate' from='0' to='360' dur='4s' repeatCount='indefinite'/>" if playing else ""
+    # disco sempre gira (mais devagar quando parado); o braço indica se está tocando
+    spin = f"<animateTransform attributeName='transform' type='rotate' from='0' to='360' dur='{4 if playing else 9}s' repeatCount='indefinite'/>"
     park = "" if playing else " transform='rotate(-49 320 56)'"
     return (
         "<defs>"
@@ -98,7 +98,7 @@ def eq(playing):
         f"style='animation-duration:{.55+i%4*.17:.2f}s;animation-delay:-{i*.13:.2f}s;--h:{h}'/>"
         for i, h in enumerate(hs)
     )
-    anim = ".b{transform-box:fill-box;transform-origin:bottom;animation:eq ease-in-out infinite alternate}" if playing else ".b{transform-box:fill-box;transform-origin:bottom;transform:scaleY(.12);opacity:.35}"
+    anim = ".b{transform-box:fill-box;transform-origin:bottom;animation:eq ease-in-out infinite alternate" + ("}" if playing else ";opacity:.4}")
     css = f"{anim}@keyframes eq{{from{{transform:scaleY(.12)}}to{{transform:scaleY(var(--h))}}}}@media (prefers-reduced-motion:reduce){{.b{{animation:none}}}}"
     return f"<style>{css}</style>{bars}"
 
