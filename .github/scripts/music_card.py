@@ -59,7 +59,14 @@ def vinyl(cover, playing):
     # arm: apoiado no disco quando está tocando, recolhido na lateral quando não
     # disco sempre gira (mais devagar quando parado); o braço indica se está tocando
     spin = f"<animateTransform attributeName='transform' type='rotate' from='0' to='360' dur='{4 if playing else 9}s' repeatCount='indefinite'/>"
+    # braço: tocando => desce até o disco (2 s) e fica "seguindo o sulco" com leve oscilação; parado => recolhido
     park = "" if playing else " transform='rotate(-49 320 56)'"
+    arm = (
+        "<animateTransform attributeName='transform' type='rotate' from='-49 320 56' to='0 320 56' dur='2s' fill='freeze' "
+        "calcMode='spline' keyTimes='0;1' keySplines='.3 0 .2 1'/>"
+        "<animateTransform attributeName='transform' type='rotate' additive='sum' begin='2s' dur='9s' repeatCount='indefinite' "
+        "values='0 320 56;-1.8 320 56;0 320 56;1.4 320 56;0 320 56'/>"
+    ) if playing else ""
     return (
         "<defs>"
         "<radialGradient id='rec'><stop offset='0' stop-color='#1b0733'/><stop offset='.55' stop-color='#0a0212'/>"
@@ -83,7 +90,7 @@ def vinyl(cover, playing):
         "<path d='M0 0 L-119 -39 A125 125 0 0 0 -119 39 Z' fill='url(#shine)'/></g>"
         f"<circle r='125' fill='none' stroke='#4b1a78' stroke-width='2'/></g>"
         # braço do toca-discos
-        f"<g{park}><circle cx='320' cy='56' r='15' fill='#1a0630' stroke='{P2}' stroke-width='3'/>"
+        f"<g{park}>{arm}<circle cx='320' cy='56' r='15' fill='#1a0630' stroke='{P2}' stroke-width='3'/>"
         "<path d='M320 56 L262 104 L249 117' fill='none' stroke='#cbb0e8' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/>"
         f"<circle cx='342' cy='37' r='9' fill='{P1}' stroke='{P2}' stroke-width='2'/>"
         f"<rect x='238' y='110' width='20' height='11' rx='3' fill='{NEON}' transform='rotate(-40 248 116)'/></g>"
