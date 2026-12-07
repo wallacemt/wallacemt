@@ -17,19 +17,9 @@
 
 <img src="assets/divider-3.webp" width="100%" alt=""/>
 
-<table>
-  <tr>
-    <td width="200" align="center"><img src="assets/mascot.webp" width="180" alt="mascote"/></td>
-    <td>
-      <b>Salvador, BA 🇧🇷</b><br/>
-      Construo produtos full stack e infraestrutura na AWS.<br/>
-      Agora: <b>Critix Vault Desktop</b> (Tauri + Rust) · estudando: violino 🎻 e teoria musical
-    </td>
-    <td width="70" align="center"><img src="assets/neon.svg" height="170" alt=""/></td>
-  </tr>
-</table>
+<p align="center"><img src="assets/about.svg" width="100%" alt="Sobre mim: Salvador, BA. Full Stack Developer e Cloud Engineer. Construindo o Critix Vault Desktop (Tauri + Rust). Infra na AWS. Estudando violino e teoria musical."/></p>
 
-<p align="center"><img src="assets/music-card.svg?v=ef51c4c2" alt="ouvindo agora" width="100%"/></p>
+<p align="center"><img src="assets/music-card.svg?v=cabcfed1" alt="ouvindo agora" width="100%"/></p>
 
 <img src="assets/divider-1.webp" width="100%" alt=""/>
 

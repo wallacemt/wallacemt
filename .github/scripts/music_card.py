@@ -3,7 +3,7 @@
 uso: python3 music_card.py <saida.svg> [usuario]
 Falha de rede/API => mantém o card anterior e sai com 0 (não quebra o workflow).
 """
-import base64, collections, html, json, os, sys, urllib.request
+import base64, collections, html, json, os, sys, time, urllib.request
 from datetime import datetime, timedelta, timezone
 
 OUT = sys.argv[1]
@@ -16,7 +16,9 @@ MES = "jan fev mar abr mai jun jul ago set out nov dez".split()
 
 
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "profile-readme-music-card"})
+    # no-cache + parâmetro único: evita resposta velha de CDN/cache intermediário
+    url += ("&" if "?" in url else "?") + f"_={int(time.time())}"
+    req = urllib.request.Request(url, headers={"User-Agent": "profile-readme-music-card", "Cache-Control": "no-cache"})
     with urllib.request.urlopen(req, timeout=20) as r:
         return r.read()
 
@@ -55,6 +57,8 @@ def vinyl(cover, playing):
         f"<image href='{cover}' x='-58' y='-58' width='116' height='116' clip-path='url(#lbl)'/>" if cover else ""
     )
     # arm: apoiado no disco quando está tocando, recolhido na lateral quando não
+    # disco só gira quando está tocando
+    spin = "<animateTransform attributeName='transform' type='rotate' from='0' to='360' dur='4s' repeatCount='indefinite'/>" if playing else ""
     park = "" if playing else " transform='rotate(-49 320 56)'"
     return (
         "<defs>"
@@ -65,7 +69,7 @@ def vinyl(cover, playing):
         "<clipPath id='lbl'><circle r='58'/></clipPath><clipPath id='disc'><circle r='125'/></clipPath></defs>"
         "<g transform='translate(170 170)'>"
         "<circle r='131' fill='#000' opacity='.35'/>"  # sombra
-        f"<g><animateTransform attributeName='transform' type='rotate' from='0' to='360' dur='4s' repeatCount='indefinite'/>"
+        f"<g>{spin}"
         f"<circle r='125' fill='url(#rec)'/>{grooves}"
         "<circle r='84' fill='none' stroke='#000' stroke-width='3' opacity='.55'/>"
         "<circle r='104' fill='none' stroke='#000' stroke-width='3' opacity='.55'/>"
@@ -106,6 +110,11 @@ def main():
         return
     playing = j(f"{LB}/user/{USER}/playing-now")["payload"]["listens"]
     cur = playing[0] if playing else listens[0]
+    if not playing:
+        # o importador do Spotify só registra a ouvida (listened_at = início da faixa) sem playing-now:
+        # se ainda estamos dentro da duração da faixa, considera que está tocando
+        dur = (cur["track_metadata"].get("additional_info") or {}).get("duration_ms") or 360000
+        playing = time.time() < cur["listened_at"] + dur / 1000 + 90
     if playing:
         label = "▶ NOW SPINNING"
     else:
@@ -124,7 +133,7 @@ def main():
 
     comp, perf = split(cur)
     b = f"<rect x='20' y='20' width='1620' height='300' rx='14' fill='#000' opacity='.55' stroke='{P2}' stroke-width='3'/>"
-    b += vinyl(cover, bool(playing)) + eq(bool(playing))
+    b += vinyl(cover, playing) + eq(playing)
     b += f"<text x='372' y='80' {F} font-size='22' fill='{P2}'>{esc(label)}</text>"
     b += f"<text x='372' y='140' {F} font-size='30' font-weight='700' fill='#f3e8ff'>{esc(cut(work(cur), 44))}</text>"
     b += f"<text x='372' y='188' {F} font-size='28' fill='{NEON}'>{esc(cut(comp, 40))}</text>"
