@@ -60,13 +60,13 @@ def vinyl(cover, playing):
     # disco sempre gira (mais devagar quando parado); o braço indica se está tocando
     spin = f"<animateTransform attributeName='transform' type='rotate' from='0' to='360' dur='{4 if playing else 9}s' repeatCount='indefinite'/>"
     # braço: tocando => desce até o disco (2 s) e fica "seguindo o sulco" com leve oscilação; parado => recolhido
-    park = "" if playing else " transform='rotate(-49 320 56)'"
+    park = ""
     arm = (
         "<animateTransform attributeName='transform' type='rotate' from='-49 320 56' to='0 320 56' dur='2s' fill='freeze' "
         "calcMode='spline' keyTimes='0;1' keySplines='.3 0 .2 1'/>"
         "<animateTransform attributeName='transform' type='rotate' additive='sum' begin='2s' dur='9s' repeatCount='indefinite' "
         "values='0 320 56;-1.8 320 56;0 320 56;1.4 320 56;0 320 56'/>"
-    ) if playing else ""
+    )
     return (
         "<defs>"
         "<radialGradient id='rec'><stop offset='0' stop-color='#1b0733'/><stop offset='.55' stop-color='#0a0212'/>"
