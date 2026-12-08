@@ -101,13 +101,80 @@ def eq(playing):
     # equalizador: anima só quando está tocando; parado = barras baixas e apagadas
     hs = [.5, .9, .65, 1, .75, .55, .95, .7]
     bars = "".join(
-        f"<rect class='b' x='{1088+i*12}' y='46' width='7' height='44' rx='2' fill='{NEON}' "
+        f"<rect class='b' x='{1054+i*12}' y='46' width='7' height='44' rx='2' fill='{NEON}' "
         f"style='animation-duration:{.55+i%4*.17:.2f}s;animation-delay:-{i*.13:.2f}s;--h:{h}'/>"
         for i, h in enumerate(hs)
     )
     anim = ".b{transform-box:fill-box;transform-origin:bottom;animation:eq ease-in-out infinite alternate" + ("}" if playing else ";opacity:.4}")
     css = f"{anim}@keyframes eq{{from{{transform:scaleY(.12)}}to{{transform:scaleY(var(--h))}}}}@media (prefers-reduced-motion:reduce){{.b{{animation:none}}}}"
     return f"<style>{css}</style>{bars}"
+
+
+def cover_of(l, small=False):
+    """Capa via oEmbed público do Spotify (data URI). small=64px p/ miniaturas. Falha => ''."""
+    try:
+        url = l["track_metadata"]["additional_info"]["origin_url"]
+        th = j("https://open.spotify.com/oembed?url=" + url)["thumbnail_url"]
+        if small:
+            try:
+                return "data:image/jpeg;base64," + base64.b64encode(get(th.replace("ab67616d00001e02", "ab67616d00004851"))).decode()
+            except Exception:
+                pass
+        return "data:image/jpeg;base64," + base64.b64encode(get(th)).decode()
+    except Exception:
+        return ""
+
+
+def fmt_dur(ms):
+    s = int(ms // 1000)
+    return f"{s // 60}:{s % 60:02d}"
+
+
+def player(playing, dur_ms, frac):
+    """Barra de progresso + controles (anterior / play-pause / próxima) no centro do card."""
+    x0, w, y = 400, 750, 238
+    if playing:
+        w0 = max(0, min(w, round(w * frac)))
+        rem = max(1, int(dur_ms * (1 - frac) / 1000))
+        a = lambda attr, f, t: f"<animate attributeName='{attr}' from='{f}' to='{t}' dur='{rem}s' fill='freeze'/>"
+        fill = f"<rect x='{x0}' y='{y}' width='{w0}' height='6' rx='3' fill='{NEON}'>{a('width', w0, w)}</rect>"
+        knob = f"<circle cx='{x0+w0}' cy='{y+3}' r='8' fill='#f3e8ff'>{a('cx', x0+w0, x0+w)}</circle>"
+    else:
+        fill = f"<rect x='{x0}' y='{y}' width='{w}' height='6' rx='3' fill='{P2}'/>"
+        knob = f"<circle cx='{x0+w}' cy='{y+3}' r='8' fill='#f3e8ff' opacity='.6'/>"
+    cx, cy = x0 + w // 2, 286
+    icon = (  # tocando => pausa; parado => play
+        f"<rect x='{cx-8}' y='{cy-10}' width='6' height='20' rx='1.5' fill='{BG}'/><rect x='{cx+3}' y='{cy-10}' width='6' height='20' rx='1.5' fill='{BG}'/>"
+        if playing
+        else f"<path d='M{cx-6} {cy-11} L{cx+11} {cy} L{cx-6} {cy+11} Z' fill='{BG}'/>"
+    )
+    skip = lambda dx, d: f"<g transform='translate({cx+dx} {cy})' fill='#f3e8ff' opacity='.85'>{d}</g>"
+    prev = skip(-72, "<rect x='-11' y='-10' width='3.5' height='20' rx='1'/><path d='M10 -10 L-6 0 L10 10 Z'/>")
+    nxt = skip(72, "<rect x='7.5' y='-10' width='3.5' height='20' rx='1'/><path d='M-10 -10 L6 0 L-10 10 Z'/>")
+    return (
+        f"<rect x='{x0}' y='{y}' width='{w}' height='6' rx='3' fill='{P1}'/>{fill}{knob}"
+        f"<text x='{x0+w}' y='{y+34}' text-anchor='end' {F} font-size='16' fill='#f3e8ff' opacity='.6'>{fmt_dur(dur_ms)}</text>"
+        f"{prev}{nxt}<circle cx='{cx}' cy='{cy}' r='24' fill='{NEON}'/>{icon}"
+    )
+
+
+def recent_list(rest, covers):
+    """Coluna lateral direita: capas + título das últimas ouvidas."""
+    out = ""
+    for i, l in enumerate(rest):
+        cy = 46 + i * 62
+        op = .95 - i * .1
+        if covers[i]:
+            img = f"<image href='{covers[i]}' x='1215' y='{cy}' width='52' height='52' clip-path='url(#rc{i})' preserveAspectRatio='xMidYMid slice'/>"
+        else:
+            img = f"<rect x='1215' y='{cy}' width='52' height='52' rx='6' fill='{P1}'/><text x='1241' y='{cy+35}' text-anchor='middle' {F} font-size='24' fill='{P2}'>♪</text>"
+        out += (
+            f"<clipPath id='rc{i}'><rect x='1215' y='{cy}' width='52' height='52' rx='6'/></clipPath>{img}"
+            f"<rect x='1215' y='{cy}' width='52' height='52' rx='6' fill='none' stroke='{P2}' stroke-opacity='.5' stroke-width='1.5'/>"
+            f"<text x='1283' y='{cy+22}' {F} font-size='18' fill='{NEON}' opacity='{op}'>{esc(cut(split(l)[0], 28))}</text>"
+            f"<text x='1283' y='{cy+44}' {F} font-size='16' fill='#f3e8ff' opacity='{op-.1:.2f}'>{esc(cut(work(l), 32))}</text>"
+        )
+    return out
 
 
 def main():
@@ -130,26 +197,23 @@ def main():
     rest = [l for l in listens if l is not cur][:4]
     top = [n for n, _ in collections.Counter(split(l)[0] for l in listens).most_common(3)]
 
-    cover = ""
-    try:  # capa via oEmbed público do Spotify; sem capa => rótulo liso
-        url = cur["track_metadata"]["additional_info"]["origin_url"]
-        th = j("https://open.spotify.com/oembed?url=" + url)["thumbnail_url"]
-        cover = "data:image/jpeg;base64," + base64.b64encode(get(th)).decode()
-    except Exception:
-        pass
+    cover = cover_of(cur)
+    covers = [cover_of(l, small=True) for l in rest]
+    dur_ms = (cur["track_metadata"].get("additional_info") or {}).get("duration_ms") or 0
+    # fração já tocada, quantizada em 5% (evita commit a cada rodada de 30 min dentro da mesma faixa)
+    frac = min(.95, max(0, int((time.time() - cur["listened_at"]) / (dur_ms / 1000) * 20) / 20)) if dur_ms else 0
 
     comp, perf = split(cur)
     b = f"<rect x='20' y='20' width='1620' height='300' rx='14' fill='#000' opacity='.55' stroke='{P2}' stroke-width='3'/>"
     b += vinyl(cover, playing) + eq(playing)
-    b += f"<text x='372' y='80' {F} font-size='22' fill='{P2}'>{esc(label)}</text>"
-    b += f"<text x='372' y='140' {F} font-size='30' font-weight='700' fill='#f3e8ff'>{esc(cut(work(cur), 44))}</text>"
-    b += f"<text x='372' y='188' {F} font-size='28' fill='{NEON}'>{esc(cut(comp, 40))}</text>"
-    b += f"<text x='372' y='228' {F} font-size='22' fill='#f3e8ff' opacity='.7'>{esc(cut(perf, 50))}</text>"
-    b += f"<text x='372' y='290' {F} font-size='20' fill='{P2}'>top recente → {esc(' · '.join(n.split()[-1] for n in top))}</text>"
+    b += f"<text x='400' y='80' {F} font-size='22' fill='{P2}'>{esc(label)}</text>"
+    b += f"<text x='400' y='134' {F} font-size='30' font-weight='700' fill='#f3e8ff'>{esc(cut(work(cur), 40))}</text>"
+    b += f"<text x='400' y='176' {F} font-size='26' fill='{NEON}'>{esc(cut(comp, 40))}</text>"
+    b += f"<text x='400' y='208' {F} font-size='20' fill='#f3e8ff' opacity='.7'>{esc(cut(perf, 58))}</text>"
+    b += player(playing, dur_ms, frac) if dur_ms else ""
+    b += f"<text x='40' y='334' {F} font-size='16' fill='{P2}'>top → {esc(' · '.join(n.split()[-1] for n in top))}</text>"
     b += f"<line x1='1190' y1='50' x2='1190' y2='290' stroke='{P1}' stroke-width='2'/>"
-    for i, l in enumerate(rest):
-        b += f"<text x='1215' y='{88+i*50}' {F} font-size='19' fill='{NEON}' opacity='{.95-i*.12}'>{esc(cut(split(l)[0], 34))}</text>"
-        b += f"<text x='1215' y='{110+i*50}' {F} font-size='17' fill='#f3e8ff' opacity='{.8-i*.1}'>{esc(cut(work(l), 40))}</text>"
+    b += recent_list(rest, covers)
     svg = (
         "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1660 340' width='1660' height='340'>"
         f"<defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='{BG}'/><stop offset='1' stop-color='{P1}'/></linearGradient></defs>"
