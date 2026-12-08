@@ -12,6 +12,6 @@ export default {
       },
       body: JSON.stringify({ ref: "main" }),
     });
-    if (r.status !== 204) console.log("dispatch falhou", r.status, await r.text());
+    console.log("dispatch", r.status, r.status === 204 ? "" : await r.text());
   },
 };
