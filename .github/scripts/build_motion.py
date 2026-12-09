@@ -116,8 +116,9 @@ for name, title, sub in [("projects", "Projects", "ao vivo do portfólio"), ("st
 
 # sobre mim: mascote + "terminal" com linhas chave → valor que entram em sequência
 rows = [("local", "Salvador, BA · Brasil"), ("função", "Full Stack Dev &amp; Cloud Engineer"),
-        ("construindo", "Critix Vault Desktop (Tauri + Rust)"), ("infra", "AWS · Docker · CI/CD"),
-        ("estudando", "violino & teoria musical"), ("tocando", "veja o toca-discos abaixo ↓")]
+        ("construindo", "sistemas multi-agents &amp; produtos com IA"), ("stack", "TypeScript · Rust · Python"),
+        ("infra", "AWS · Docker · CI/CD"), ("estudando", "IA e agents + teoria musical"),
+        ("canal", "youtube.com/@wallacedevv"), ("tocando", "veja o toca-discos abaixo ↓")]
 body, css = "", ("@keyframes in{from{opacity:0;transform:translateX(-16px)}to{opacity:1;transform:none}}"
                  ".row{opacity:0;animation:in .6s ease-out forwards}"
                  ".bk{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}"
@@ -129,15 +130,15 @@ for i, (k, v) in enumerate(rows):
              f"<text x='610' y='{y}' {F} font-size='25' fill='#d629d9'>→</text>"
              f"<text x='650' y='{y}' {F} font-size='28' font-weight='700' fill='#f3e8ff'>{v.replace('&amp;', '&').replace('&', '&amp;')}</text></g>")
 about = (
-    "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1660 380' width='1660' height='380'>"
+    "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1660 470' width='1660' height='470'>"
     f"<style>{css}</style>"
     "<defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0f0526'/><stop offset='1' stop-color='#2f0559'/></linearGradient></defs>"
-    "<rect x='3' y='3' width='1654' height='374' rx='18' fill='url(#g)' stroke='#8921a6' stroke-opacity='.6' stroke-width='3'/>"
-    f"<image href='data:image/webp;base64,{b64('assets/mascot.webp')}' x='50' y='34' width='312' height='312'/>"
+    "<rect x='3' y='3' width='1654' height='464' rx='18' fill='url(#g)' stroke='#8921a6' stroke-opacity='.6' stroke-width='3'/>"
+    f"<image href='data:image/webp;base64,{b64('assets/mascot.webp')}' x='50' y='79' width='312' height='312'/>"
     f"<text x='400' y='84' {F} font-size='26' fill='#8921a6'>wallace@underground:~$</text>"
     f"<text x='775' y='84' {F} font-size='26' font-weight='700' fill='#f3e8ff'>cat sobre.md</text>"
     f"<rect class='bk' x='975' y='62' width='14' height='28' fill='#d629d9'/>"
     f"{body}"
-    f"<image href='data:image/webp;base64,{b64('assets/neon-ornament.webp')}' x='1480' y='40' width='100' height='300' preserveAspectRatio='xMidYMid meet'/></svg>"
+    f"<image href='data:image/webp;base64,{b64('assets/neon-ornament.webp')}' x='1480' y='85' width='100' height='300' preserveAspectRatio='xMidYMid meet'/></svg>"
 )
 open("assets/about.svg", "w", encoding="utf-8").write(about)

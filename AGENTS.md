@@ -3,14 +3,16 @@
 README de perfil dinâmico. Páginas estáticas + Actions que regeneram partes dele. Sem build, sem dependências (Python stdlib).
 
 ## Estrutura
-- `README.md` — HTML puro (GitHub remove JS e `style=`). Blocos entre marcadores `<!-- X_START -->`/`<!-- X_END -->` são reescritos por scripts: **não edite à mão** `PROJECTS`, `STACK`, `CERTS`, `ROTATING_GIF`.
+- `README.md` — HTML puro (GitHub remove JS e `style=`). Blocos entre marcadores `<!-- X_START -->`/`<!-- X_END -->` são reescritos por scripts: **não edite à mão** `PROJECTS`, `STACK`, `CERTS`, `ROTATING_GIF`, `YOUTUBE`.
 - `assets/` — imagens finais (`.webp`, `.gif`, `.svg`). `card-*.svg`, `music-card.svg` e `hero-*.svg` são gerados/compostos (SVG com imagem embutida em base64, pois SVG em `<img>` não carrega recurso externo).
 - `.github/scripts/`
   - `profile_cards.py` — API do portfólio (`api.wallacedev.com.br`) → cards de projeto, stack, certs/badges.
   - `music_card.py` — ListenBrainz (`wallacedev`) + capa via oEmbed do Spotify → `assets/music-card.svg` (vinil animado).
-  - `build_motion.py` — compõe `hero-*.svg` (chuva + digitação) e `neon.svg` (pisca) a partir de `assets/src/hero-*.webp` e `assets/neon-ornament.webp`. Rode à mão ao mudar texto/arte da capa.
+  - `youtube_card.py` — feed RSS do canal @wallacedevv (sem API key) → `assets/youtube-card.svg` + bloco `YOUTUBE`.
+  - `activity_card.py` — GraphQL do GitHub (precisa `GITHUB_TOKEN`) → `assets/activity.svg` (stats + heatmap); roda no workflow `3d-contrib`.
+  - `build_motion.py` — compõe `hero-*.svg` (chuva + digitação) `about.svg` (texto do "sobre" fica em `rows`) e `neon.svg` (pisca) a partir de `assets/src/hero-*.webp` e `assets/neon-ornament.webp`. Rode à mão ao mudar texto/arte da capa.
   - `rotate_gif.py` — alterna os loops escuros/claros no marcador `ROTATING_GIF`.
-- `.github/workflows/` — `profile-cards` (6h), `music-card` (30 min), `rotate-gifs` (diário). Todos no grupo `concurrency: profile-commit` e commitam com `git-auto-commit-action` só se houve mudança.
+- `.github/workflows/` — `profile-cards` (6h), `music-card` (30 min), `youtube-card` (6h), `rotate-gifs` (diário). Todos no grupo `concurrency: profile-commit` e commitam com `git-auto-commit-action` só se houve mudança.
 - `docs/ASSET-PROMPTS.md` — prompts do GPT que geraram as ilustrações (IDs A01–A10, L1–L5).
 
 ## Comandos (rodar na raiz)

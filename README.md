@@ -11,15 +11,18 @@
   <a href="https://wallacedev.com.br"><img src="https://img.shields.io/badge/PORTFOLIO-wallacedev.com.br-d629d9?style=for-the-badge&labelColor=0f0526"/></a>
   <a href="https://www.linkedin.com/in/wallace-santanak0/"><img src="https://img.shields.io/badge/LinkedIn-8921a6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f0526"/></a>
   <a href="mailto:wallacesantanak0@gmail.com"><img src="https://img.shields.io/badge/Gmail-8921a6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f0526"/></a>
-  <a href="https://www.instagram.com/wallace_stm"><img src="https://img.shields.io/badge/Instagram-8921a6?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0f0526"/></a>
-  <a href="https://discord.gg/FkYHQEgr"><img src="https://img.shields.io/badge/Discord-8921a6?style=for-the-badge&logo=discord&logoColor=white&labelColor=0f0526"/></a>
+  <a href="https://www.youtube.com/@wallacedevv"><img src="https://img.shields.io/badge/YouTube-8921a6?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0f0526"/></a>
 </p>
 
 <img src="assets/divider-3.webp" width="100%" alt=""/>
 
-<p align="center"><img src="assets/about.svg" width="100%" alt="Sobre mim: Salvador, BA. Full Stack Developer e Cloud Engineer. Construindo o Critix Vault Desktop (Tauri + Rust). Infra na AWS. Estudando violino e teoria musical."/></p>
+<p align="center"><img src="assets/about.svg" width="100%" alt="Sobre mim: Salvador, BA. Full Stack Developer e Cloud Engineer. Construindo sistemas multi-agents e produtos com IA. Stack TypeScript, Rust e Python. Infra na AWS. Estudando IA e agents e teoria musical. Canal no YouTube @wallacedevv."/></p>
 
 <p align="center"><img src="assets/music-card.svg?v=495dffc7" alt="ouvindo agora" width="100%"/></p>
+
+<!-- YOUTUBE_START -->
+<a href='https://www.youtube.com/watch?v=v5_YyPd109c'><img src='assets/youtube-card.svg?v=11824cf4' width='100%' alt='Último vídeo: #1 - Meu banco funciona. Mesmo assim, vou reconstruir tudo.'/></a>
+<!-- YOUTUBE_END -->
 
 <img src="assets/divider-1.webp" width="100%" alt=""/>
 
@@ -65,10 +68,7 @@
 
 <img src="assets/h-activity.svg" width="100%" alt="Activity"/>
 
-<div align="center" style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
-
-  <img alt="streak-stats" height="165em" src="https://github-readme-streak-stats-eight.vercel.app/?user=wallacemt&theme=tokyonight&hide_border=true&border_radius=4.5&locale=pt_BR&short_numbers=true&date_format=j+M%5B+Y%5D&mode=daily&sections=total%2Ccurrent%2Clongest&card_width=495&card_height=195&type=svg&hide_current_streak=true"/>
-</div>
+<p align="center"><img src="assets/activity.svg" width="100%" alt="contribuições no GitHub: total, maior sequência, melhor dia, ano mais ativo e heatmap dos últimos 12 meses"/></p>
 
 <p align="center"><img src="profile-3d-contrib/profile-purple.svg" width="100%" alt="contribuições em 3D"/></p>
 

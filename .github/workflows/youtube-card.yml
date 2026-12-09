@@ -1,0 +1,29 @@
+name: Update YouTube Card
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"   # a cada 6h; vídeos novos são raros
+  workflow_dispatch:
+
+concurrency:
+  group: profile-commit
+  cancel-in-progress: false
+
+jobs:
+  youtube:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build YouTube card
+        run: python3 .github/scripts/youtube_card.py
+
+      # só commita se saiu vídeo novo
+      - uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: update youtube card [skip ci]"
+          file_pattern: assets/youtube-card.svg README.md
+          commit_author: "github-actions[bot] <github-actions[bot]@users.noreply.github.com>"
