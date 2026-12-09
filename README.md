@@ -19,7 +19,7 @@
 
 <p align="center"><img src="assets/about.svg" width="100%" alt="Sobre mim: Salvador, BA. Full Stack Developer e Cloud Engineer. Construindo o Critix Vault Desktop (Tauri + Rust). Infra na AWS. Estudando violino e teoria musical."/></p>
 
-<p align="center"><img src="assets/music-card.svg?v=9cf0a477" alt="ouvindo agora" width="100%"/></p>
+<p align="center"><img src="assets/music-card.svg?v=402b0d16" alt="ouvindo agora" width="100%"/></p>
 
 <img src="assets/divider-1.webp" width="100%" alt=""/>
 
