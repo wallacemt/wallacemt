@@ -18,7 +18,7 @@
 
 <p align="center"><img src="assets/about.svg" width="100%" alt="Sobre mim: Salvador, BA. Full Stack Developer e Cloud Engineer. Construindo sistemas multi-agents e produtos com IA. Stack TypeScript, Rust e Python. Infra na AWS. Estudando IA e agents e teoria musical. Canal no YouTube @wallacedevv."/></p>
 
-<p align="center"><img src="assets/music-card.svg?v=64daf918" alt="ouvindo agora" width="100%"/></p>
+<p align="center"><img src="assets/music-card.svg?v=aedba244" alt="ouvindo agora" width="100%"/></p>
 
 <!-- YOUTUBE_START -->
 <a href='https://www.youtube.com/watch?v=v5_YyPd109c'><img src='assets/youtube-card.svg?v=11824cf4' width='100%' alt='Último vídeo: #1 - Meu banco funciona. Mesmo assim, vou reconstruir tudo.'/></a>
