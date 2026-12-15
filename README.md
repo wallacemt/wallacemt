@@ -21,7 +21,7 @@
 <p align="center"><img src="assets/music-card.svg?v=85b37b13" alt="ouvindo agora" width="100%"/></p>
 
 <!-- YOUTUBE_START -->
-<a href='https://www.youtube.com/watch?v=v5_YyPd109c'><img src='assets/youtube-card.svg?v=11824cf4' width='100%' alt='Último vídeo: #1 - Meu banco funciona. Mesmo assim, vou reconstruir tudo.'/></a>
+<a href='https://www.youtube.com/watch?v=v5_YyPd109c'><img src='assets/youtube-card.svg?v=5f90b9a6' width='100%' alt='Último vídeo: Meu banco funciona. Mesmo assim, vou reconstruir tudo | DevBank #1'/></a>
 <!-- YOUTUBE_END -->
 
 <img src="assets/divider-1.webp" width="100%" alt=""/>
