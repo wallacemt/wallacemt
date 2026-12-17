@@ -54,6 +54,7 @@
 
 <!-- CERTS_START -->
 <p align='center'>
+  <a href='https://www.credly.com/badges/eb1b111f-bedb-4142-aecb-0a53f1454997/public_urla'><img src='https://res.cloudinary.com/dg9hqvlas/image/upload/v1797467722/portifolio/certifications/badges/v9e0tqt5tfbi0nvvsfms.png' width='15%' hspace='0.6%' alt='AWS Certified AI Practitioner' title='AWS Certified AI Practitioner'/></a>
   <a href='https://www.credly.com/badges/0bc36780-1818-480c-baec-5dbd8c020dbd/public_url'><img src='https://res.cloudinary.com/dg9hqvlas/image/upload/v1795104784/portifolio/certifications/badges/fsninvmiczx6anhchuvk.png' width='15%' hspace='0.6%' alt='AWS Certified Developer – Associate' title='AWS Certified Developer – Associate'/></a>
   <a href='https://www.credly.com/badges/5be872a8-9fd5-480d-b67d-3074198b5491/public_url'><img src='https://res.cloudinary.com/dg9hqvlas/image/upload/v1780409495/aws-certified-cloud-practitioner_uezm74.png' width='15%' hspace='0.6%' alt='AWS Cloud Practitioner' title='AWS Cloud Practitioner'/></a>
   <a href='https://www.credly.com/badges/8015b08b-9663-4c99-a303-d7f961f8b7d8/public_url'><img src='https://res.cloudinary.com/dg9hqvlas/image/upload/v1780587094/aws-re-start-graduate_k4ds5h.png' width='15%' hspace='0.6%' alt='AWS re/Start Graduate' title='AWS re/Start Graduate'/></a>
