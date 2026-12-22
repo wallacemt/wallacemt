@@ -31,12 +31,12 @@
 <!-- PROJECTS_START -->
 <table>
   <tr>
-    <td width='50%'><a href='https://apps.microsoft.com/detail/9NN8QWP08TXP?hl=neutral&amp;gl=BR&amp;ocid=pdpshare'><img src='assets/card-1.svg' width='100%' alt='Critix Vault Desktop'/></a></td>
-    <td width='50%'><a href='https://aniweek.wallacedev.com.br/'><img src='assets/card-2.svg' width='100%' alt='Aniweek'/></a></td>
+    <td width='50%'><a href='https://github.com/wallacemt/sirius-project'><img src='assets/card-1.svg' width='100%' alt='Sirius'/></a></td>
+    <td width='50%'><a href='https://apps.microsoft.com/detail/9NR3Z3HZT1NJ?hl=pt-BR&amp;gl=BR'><img src='assets/card-2.svg' width='100%' alt='Cress'/></a></td>
   </tr>
   <tr>
-    <td width='50%'><a href='https://awslq.wallacedev.com.br/'><img src='assets/card-3.svg' width='100%' alt='AWS Quest'/></a></td>
-    <td width='50%'><a href='https://github.com/wallacemt/doalink-front'><img src='assets/card-4.svg' width='100%' alt='DoaLink'/></a></td>
+    <td width='50%'><a href='https://loadforge.wallacedev.com.br'><img src='assets/card-3.svg' width='100%' alt='LoadForge'/></a></td>
+    <td width='50%'><a href='https://apps.microsoft.com/detail/9NN8QWP08TXP?hl=neutral&amp;gl=BR&amp;ocid=pdpshare'><img src='assets/card-4.svg' width='100%' alt='Critix Vault Desktop'/></a></td>
   </tr>
 </table>
 <p align='center'><a href='https://wallacedev.com.br'><img src='assets/btn-projects.svg' width='360' alt='ver mais projetos'/></a></p>
@@ -54,7 +54,7 @@
 
 <!-- CERTS_START -->
 <p align='center'>
-  <a href='https://www.credly.com/badges/eb1b111f-bedb-4142-aecb-0a53f1454997/public_urla'><img src='https://res.cloudinary.com/dg9hqvlas/image/upload/v1797467722/portifolio/certifications/badges/v9e0tqt5tfbi0nvvsfms.png' width='15%' hspace='0.6%' alt='AWS Certified AI Practitioner' title='AWS Certified AI Practitioner'/></a>
+  <a href='https://www.credly.com/badges/eb1b111f-bedb-4142-aecb-0a53f1454997/public_url'><img src='https://res.cloudinary.com/dg9hqvlas/image/upload/v1797467722/portifolio/certifications/badges/v9e0tqt5tfbi0nvvsfms.png' width='15%' hspace='0.6%' alt='AWS Certified AI Practitioner' title='AWS Certified AI Practitioner'/></a>
   <a href='https://www.credly.com/badges/0bc36780-1818-480c-baec-5dbd8c020dbd/public_url'><img src='https://res.cloudinary.com/dg9hqvlas/image/upload/v1795104784/portifolio/certifications/badges/fsninvmiczx6anhchuvk.png' width='15%' hspace='0.6%' alt='AWS Certified Developer – Associate' title='AWS Certified Developer – Associate'/></a>
   <a href='https://www.credly.com/badges/5be872a8-9fd5-480d-b67d-3074198b5491/public_url'><img src='https://res.cloudinary.com/dg9hqvlas/image/upload/v1780409495/aws-certified-cloud-practitioner_uezm74.png' width='15%' hspace='0.6%' alt='AWS Cloud Practitioner' title='AWS Cloud Practitioner'/></a>
   <a href='https://www.credly.com/badges/8015b08b-9663-4c99-a303-d7f961f8b7d8/public_url'><img src='https://res.cloudinary.com/dg9hqvlas/image/upload/v1780587094/aws-re-start-graduate_k4ds5h.png' width='15%' hspace='0.6%' alt='AWS re/Start Graduate' title='AWS re/Start Graduate'/></a>
