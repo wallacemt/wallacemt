@@ -21,7 +21,7 @@
 <p align="center"><img src="assets/music-card.svg?v=c2a6d6a3" alt="ouvindo agora" width="100%"/></p>
 
 <!-- YOUTUBE_START -->
-<a href='https://www.youtube.com/watch?v=v5_YyPd109c'><img src='assets/youtube-card.svg?v=5f90b9a6' width='100%' alt='Último vídeo: Meu banco funciona. Mesmo assim, vou reconstruir tudo | DevBank #1'/></a>
+<a href='https://www.youtube.com/watch?v=7NAUovZg8mk'><img src='assets/youtube-card.svg?v=64d96f7d' width='100%' alt='Último vídeo: De onde vêm os módulos do meu banco (e o que quebra ao separá-los) | DevBank #2'/></a>
 <!-- YOUTUBE_END -->
 
 <img src="assets/divider-1.webp" width="100%" alt=""/>
