@@ -18,7 +18,7 @@
 
 <p align="center"><img src="assets/about.svg" width="100%" alt="Sobre mim: Salvador, BA. Full Stack Developer e Cloud Engineer. Construindo sistemas multi-agents e produtos com IA. Stack TypeScript, Rust e Python. Infra na AWS. Estudando IA e agents e teoria musical. Canal no YouTube @wallacedevv."/></p>
 
-<p align="center"><img src="assets/music-card.svg?v=a8a337b3" alt="ouvindo agora" width="100%"/></p>
+<p align="center"><img src="assets/music-card.svg?v=88570db7" alt="ouvindo agora" width="100%"/></p>
 
 <!-- YOUTUBE_START -->
 <a href='https://www.youtube.com/watch?v=7NAUovZg8mk'><img src='assets/youtube-card.svg?v=64d96f7d' width='100%' alt='Último vídeo: De onde vêm os módulos do meu banco (e o que quebra ao separá-los) | DevBank #2'/></a>
