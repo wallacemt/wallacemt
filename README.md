@@ -21,7 +21,7 @@
 <p align="center"><img src="assets/music-card.svg?v=88570db7" alt="ouvindo agora" width="100%"/></p>
 
 <!-- YOUTUBE_START -->
-<a href='https://www.youtube.com/watch?v=qilO3i7Bq7M'><img src='assets/youtube-card.svg?v=b739d9e1' width='100%' alt='Último vídeo: De onde vêm os módulos do meu banco (e o que quebra ao separá-los) | DevBank #2'/></a>
+<a href='https://www.youtube.com/watch?v=ao2ZzDbmDoQ'><img src='assets/youtube-card.svg?v=b5c0337c' width='100%' alt='Último vídeo: Saíram R$ 160 de uma conta que tinha R$ 100'/></a>
 <!-- YOUTUBE_END -->
 
 <img src="assets/divider-1.webp" width="100%" alt=""/>
