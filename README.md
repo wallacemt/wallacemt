@@ -18,7 +18,7 @@
 
 <p align="center"><img src="assets/about.svg" width="100%" alt="Sobre mim: Salvador, BA. Full Stack Developer e Cloud Engineer. Construindo sistemas multi-agents e produtos com IA. Stack TypeScript, Rust e Python. Infra na AWS. Estudando IA e agents e teoria musical. Canal no YouTube @wallacedevv."/></p>
 
-<p align="center"><img src="assets/music-card.svg?v=88570db7" alt="ouvindo agora" width="100%"/></p>
+<p align="center"><img src="assets/music-card.svg?v=d5ae85a9" alt="ouvindo agora" width="100%"/></p>
 
 <!-- YOUTUBE_START -->
 <a href='https://www.youtube.com/watch?v=ao2ZzDbmDoQ'><img src='assets/youtube-card.svg?v=b5c0337c' width='100%' alt='Último vídeo: Saíram R$ 160 de uma conta que tinha R$ 100'/></a>
